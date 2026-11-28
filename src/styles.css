@@ -1,0 +1,2098 @@
+/* =========================================================
+   DIGITAL ASSET EXCHANGE
+   MAIN STYLESHEET
+   ========================================================= */
+
+
+/* =========================================================
+   BODY
+   ========================================================= */
+
+body {
+  background-color: #f8f9fa;
+  color: #222;
+}
+
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+
+.navbar-brand {
+  letter-spacing: -1px;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+.navbar-search {
+  max-width: 320px;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.hero-section {
+  min-height: 400px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: #e9eef5;
+
+  margin-top: 20px;
+
+  padding: 50px 20px;
+}
+
+.hero-section h1 {
+  font-size: 50px;
+
+  font-weight: 700;
+}
+
+.hero-section p {
+  font-size: 20px;
+
+  margin: 20px 0 30px;
+}
+
+.hero-search {
+  display: flex;
+
+  max-width: 650px;
+}
+
+
+/* =========================================================
+   CATEGORY
+   ========================================================= */
+
+.category-card {
+  background: white;
+
+  padding: 30px 10px;
+
+  border-radius: 10px;
+
+  transition: 0.3s;
+
+  color: #222;
+
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.08);
+
+  min-height: 145px;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-icon {
+  font-size: 45px;
+
+  margin-bottom: 15px;
+
+  display: block;
+}
+
+.category-card h6 {
+  font-size: 18px;
+
+  font-weight: 600;
+
+  margin-bottom: 0;
+}
+
+
+/* =========================================================
+   PRODUCTS
+   ========================================================= */
+
+.product-card {
+  border: none;
+
+  transition: 0.3s;
+
+  overflow: hidden;
+
+  border-radius: 12px;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.product-img {
+  height: 220px;
+
+  width: 100%;
+
+  object-fit: cover;
+}
+
+.product-detail-image {
+  width: 100%;
+
+  max-height: 500px;
+
+  object-fit: cover;
+}
+
+.wishlist-button {
+  position: absolute;
+
+  right: 12px;
+
+  top: 12px;
+
+  width: 42px;
+
+  height: 42px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: white;
+
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.15);
+
+  font-size: 20px;
+}
+
+
+/* =========================================================
+   SOLD OUT
+   ========================================================= */
+
+.sold-product-image {
+  filter: grayscale(100%);
+
+  opacity: 0.55;
+}
+
+.sold-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.sold-overlay span {
+  background: #6c757d;
+
+  color: white;
+
+  padding: 10px 20px;
+
+  border-radius: 6px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   FILTER
+   ========================================================= */
+
+.filter-box {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 10px;
+
+  position: sticky;
+
+  top: 90px;
+
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =========================================================
+   AUTHENTICATION
+   LOGIN + REGISTER
+   ========================================================= */
+
+.auth-container {
+  min-height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 30px 20px;
+
+  position: relative;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 0% 0%,
+      rgba(110, 91, 255, 0.20) 0,
+      rgba(110, 91, 255, 0.20) 180px,
+      transparent 181px
+    ),
+    radial-gradient(
+      circle at 100% 100%,
+      rgba(130, 80, 255, 0.18) 0,
+      rgba(130, 80, 255, 0.18) 240px,
+      transparent 241px
+    ),
+    linear-gradient(
+      135deg,
+      #f1f2ff 0%,
+      #f8f9ff 50%,
+      #eeebff 100%
+    );
+}
+
+
+/* Decorative background */
+
+.auth-container::before {
+  content: "";
+
+  position: absolute;
+
+  width: 380px;
+
+  height: 380px;
+
+  border-radius: 50%;
+
+  background: rgba(105, 86, 255, 0.07);
+
+  top: -200px;
+
+  left: -120px;
+
+  pointer-events: none;
+}
+
+.auth-container::after {
+  content: "";
+
+  position: absolute;
+
+  width: 450px;
+
+  height: 450px;
+
+  border-radius: 50%;
+
+  background: rgba(120, 70, 255, 0.08);
+
+  right: -220px;
+
+  bottom: -220px;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   AUTH MAIN CARD
+   ========================================================= */
+
+.auth-card {
+  width: 950px;
+
+  max-width: 100%;
+
+  min-height: 650px;
+
+  border: none;
+
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  background: white;
+
+  box-shadow:
+    0 25px 70px rgba(35, 25, 90, 0.16);
+
+  position: relative;
+
+  z-index: 2;
+}
+
+
+/* =========================================================
+   AUTH LEFT PANEL
+   ========================================================= */
+
+.auth-brand-panel {
+  min-height: 650px;
+
+  height: 100%;
+
+  padding: 65px 42px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  color: white;
+
+  background:
+    radial-gradient(
+      circle at 80% 10%,
+      rgba(108, 76, 255, 0.25),
+      transparent 35%
+    ),
+    linear-gradient(
+      145deg,
+      #171a3b 0%,
+      #222452 45%,
+      #332c82 100%
+    );
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+
+/* Decorative glow */
+
+.auth-brand-panel::before {
+  content: "";
+
+  position: absolute;
+
+  width: 250px;
+
+  height: 250px;
+
+  border-radius: 50%;
+
+  background: rgba(125, 85, 255, 0.10);
+
+  top: -120px;
+
+  right: -80px;
+}
+
+
+/* =========================================================
+   BRAND LOGO
+   ========================================================= */
+
+.auth-brand-logo {
+  width: 56px;
+
+  height: 56px;
+
+  border-radius: 15px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #7558ff,
+      #8240e8
+    );
+
+  color: white;
+
+  font-size: 28px;
+
+  margin-bottom: 28px;
+
+  box-shadow:
+    0 10px 25px rgba(91, 58, 220, 0.35);
+}
+
+
+/* =========================================================
+   BRAND TITLE
+   ========================================================= */
+
+.auth-brand-title {
+  font-size: 38px;
+
+  line-height: 1.05;
+
+  font-weight: 800;
+
+  margin-bottom: 20px;
+
+  letter-spacing: -1px;
+}
+
+.auth-brand-title span {
+  display: block;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ffffff,
+      #9d8cff
+    );
+
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+
+  background-clip: text;
+}
+
+
+/* =========================================================
+   BRAND DESCRIPTION
+   ========================================================= */
+
+.auth-brand-description {
+  color: #d2d3ed;
+
+  font-size: 16px;
+
+  line-height: 1.7;
+
+  max-width: 320px;
+
+  margin-bottom: 35px;
+}
+
+
+/* =========================================================
+   BRAND FEATURES
+   ========================================================= */
+
+.auth-feature {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  margin-bottom: 20px;
+}
+
+.auth-feature-icon {
+  width: 40px;
+
+  height: 40px;
+
+  flex-shrink: 0;
+
+  border-radius: 10px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: rgba(255, 255, 255, 0.10);
+
+  color: #a998ff;
+
+  font-size: 18px;
+}
+
+.auth-feature-content h6 {
+  margin: 0 0 3px;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  color: white;
+}
+
+.auth-feature-content p {
+  margin: 0;
+
+  font-size: 11px;
+
+  color: #aaaed2;
+}
+
+
+/* =========================================================
+   AUTH RIGHT PANEL
+   ========================================================= */
+
+.auth-form-panel {
+  min-height: 650px;
+
+  height: 100%;
+
+  padding: 50px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: #ffffff;
+}
+
+.auth-form-content {
+  width: 100%;
+
+  max-width: 420px;
+}
+
+
+/* =========================================================
+   AUTH HEADING
+   ========================================================= */
+
+.auth-form-icon {
+  width: 48px;
+
+  height: 48px;
+
+  margin: 0 auto 15px;
+
+  border-radius: 14px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: #5541dc;
+
+  background: #f0efff;
+
+  font-size: 22px;
+}
+
+.auth-form-title {
+  text-align: center;
+
+  font-size: 30px;
+
+  font-weight: 800;
+
+  color: #11152a;
+
+  margin-bottom: 5px;
+}
+
+.auth-form-subtitle {
+  text-align: center;
+
+  color: #7d8297;
+
+  font-size: 13px;
+
+  margin-bottom: 28px;
+}
+
+
+/* =========================================================
+   AUTH FORM
+   ========================================================= */
+
+.auth-form-panel .form-label {
+  font-size: 13px;
+
+  font-weight: 700;
+
+  color: #20243a;
+
+  margin-bottom: 7px;
+}
+
+.auth-form-panel .form-control,
+.auth-form-panel .form-select {
+  min-height: 48px;
+
+  border-radius: 10px;
+
+  border: 1px solid #dfe2ec;
+
+  padding: 10px 14px;
+
+  font-size: 14px;
+}
+
+.auth-form-panel .form-control:focus,
+.auth-form-panel .form-select:focus {
+  border-color: #6246e5;
+
+  box-shadow:
+    0 0 0 3px rgba(98, 70, 229, 0.12);
+}
+
+
+/* =========================================================
+   PASSWORD EYE BUTTON
+   ========================================================= */
+
+.auth-form-panel .input-group .btn {
+  border-color: #dfe2ec;
+
+  color: #73788c;
+
+  background: white;
+}
+
+.auth-form-panel .input-group .btn:hover {
+  background: #f6f6fb;
+
+  color: #5744d8;
+}
+
+
+/* =========================================================
+   AUTH BUTTON
+   ========================================================= */
+
+.auth-form-panel .btn-primary {
+  min-height: 50px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-weight: 700;
+
+  background:
+    linear-gradient(
+      135deg,
+      #5744e8,
+      #7b35e8
+    );
+
+  box-shadow:
+    0 8px 20px rgba(93, 65, 225, 0.25);
+
+  transition: 0.2s ease;
+}
+
+.auth-form-panel .btn-primary:hover {
+  transform: translateY(-2px);
+
+  background:
+    linear-gradient(
+      135deg,
+      #4936d2,
+      #692ccf
+    );
+
+  box-shadow:
+    0 12px 25px rgba(93, 65, 225, 0.30);
+}
+
+
+/* =========================================================
+   AUTH LINKS
+   ========================================================= */
+
+.auth-form-panel a {
+  color: #5744d8;
+
+  font-weight: 600;
+
+  text-decoration: none;
+}
+
+.auth-form-panel a:hover {
+  color: #3927b5;
+
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   ROLE SELECTION
+   ========================================================= */
+
+.auth-role-label {
+  font-size: 13px;
+
+  font-weight: 700;
+
+  color: #20243a;
+
+  margin-bottom: 8px;
+}
+
+.auth-role-options {
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 22px;
+}
+
+.auth-role-option {
+  flex: 1;
+
+  border: 1px solid #dfe2ec;
+
+  border-radius: 12px;
+
+  padding: 12px;
+
+  background: #ffffff;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.auth-role-option:hover {
+  border-color: #8a7bea;
+
+  background: #faf9ff;
+}
+
+.auth-role-option.active {
+  border: 2px solid #6250ed;
+
+  background: #f3f1ff;
+
+  box-shadow:
+    0 4px 14px rgba(98, 80, 237, 0.10);
+}
+
+.auth-role-option-icon {
+  width: 34px;
+
+  height: 34px;
+
+  border-radius: 9px;
+
+  background: #f1f0ff;
+
+  color: #6250ed;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin-bottom: 6px;
+}
+
+.auth-role-option-title {
+  font-size: 13px;
+
+  font-weight: 700;
+
+  color: #22263a;
+}
+
+.auth-role-option-description {
+  font-size: 10px;
+
+  color: #85899a;
+}
+
+
+/* =========================================================
+   SECURITY MESSAGE
+   ========================================================= */
+
+.auth-security {
+  background: #f8f9fc;
+
+  border-radius: 8px;
+
+  padding: 10px 12px;
+
+  margin-top: 18px;
+
+  font-size: 10px;
+
+  color: #7c8296;
+
+  text-align: center;
+}
+
+.auth-security i {
+  color: #28a745;
+
+  margin-right: 5px;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+footer {
+  margin-top: 50px;
+}
+
+
+/* =========================================================
+   ORDER SUCCESS
+   ========================================================= */
+
+.success-icon {
+  width: 80px;
+
+  height: 80px;
+
+  border-radius: 50%;
+
+  background: #198754;
+
+  color: white;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin: auto;
+
+  font-size: 40px;
+}
+
+
+/* =========================================================
+   ORDER TRACKING
+   ========================================================= */
+
+.order-tracking {
+  display: flex;
+
+  align-items: flex-start;
+
+  justify-content: space-between;
+
+  position: relative;
+
+  width: 100%;
+
+  padding: 0 10px;
+}
+
+.tracking-step {
+  flex: 1;
+
+  text-align: center;
+
+  position: relative;
+
+  min-width: 100px;
+}
+
+.tracking-circle {
+  width: 42px;
+
+  height: 42px;
+
+  border-radius: 50%;
+
+  border: 2px solid #dee2e6;
+
+  background: #fff;
+
+  color: #6c757d;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin: 0 auto 10px;
+
+  position: relative;
+
+  z-index: 2;
+
+  font-weight: 600;
+}
+
+.tracking-circle.completed {
+  background: #198754;
+
+  border-color: #198754;
+
+  color: #fff;
+}
+
+.tracking-circle.active {
+  box-shadow:
+    0 0 0 5px rgba(13, 110, 253, 0.12);
+}
+
+.tracking-label {
+  font-size: 13px;
+
+  line-height: 1.3;
+}
+
+.tracking-line {
+  position: absolute;
+
+  height: 3px;
+
+  background: #dee2e6;
+
+  top: 20px;
+
+  left: 50%;
+
+  width: 100%;
+
+  z-index: 1;
+}
+
+.tracking-line.completed {
+  background: #198754;
+}
+
+.tracking-step:last-child .tracking-line {
+  display: none;
+}
+
+
+/* =========================================================
+   MY PRODUCTS
+   ========================================================= */
+
+.product-card {
+  border-radius: 12px;
+}
+
+.product-card .product-img {
+  height: 220px;
+
+  width: 100%;
+
+  object-fit: cover;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 992px) {
+
+  .navbar-search {
+    max-width: 100%;
+
+    margin: 15px 0;
+  }
+
+  .hero-section h1 {
+    font-size: 42px;
+  }
+
+  .auth-card {
+    width: 800px;
+  }
+
+  .auth-brand-panel {
+    padding: 45px 30px;
+  }
+
+  .auth-form-panel {
+    padding: 40px 30px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+  .hero-section {
+    min-height: 350px;
+
+    padding: 30px;
+  }
+
+  .hero-section h1 {
+    font-size: 34px;
+  }
+
+  .hero-section p {
+    font-size: 16px;
+  }
+
+  .hero-search {
+    display: block;
+  }
+
+  .hero-search button {
+    width: 100%;
+
+    margin-top: 10px;
+  }
+
+  .product-img {
+    height: 200px;
+  }
+
+  .filter-box {
+    position: static;
+
+    margin-bottom: 30px;
+  }
+
+
+  /* Order tracking mobile */
+
+  .order-tracking {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    padding-left: 20px;
+
+    padding-bottom: 20px;
+  }
+
+  .tracking-step {
+    width: 100%;
+
+    min-width: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    text-align: left;
+
+    min-height: 65px;
+  }
+
+  .tracking-circle {
+    margin: 0;
+
+    flex-shrink: 0;
+  }
+
+  .tracking-label {
+    margin-left: 15px;
+  }
+
+  .tracking-line {
+    width: 3px;
+
+    height: 25px;
+
+    left: 19px;
+
+    top: 42px;
+  }
+
+  .tracking-step:last-child {
+    min-height: 42px;
+  }
+
+
+  /* Authentication mobile */
+
+  .auth-container {
+    min-height: 100vh;
+
+    padding: 20px 15px;
+  }
+
+  .auth-card {
+    width: 100%;
+
+    min-height: auto;
+
+    border-radius: 18px;
+  }
+
+  .auth-brand-panel {
+    min-height: auto;
+
+    padding: 35px 30px;
+  }
+
+  .auth-brand-title {
+    font-size: 30px;
+  }
+
+  .auth-brand-description {
+    margin-bottom: 25px;
+  }
+
+  .auth-feature {
+    margin-bottom: 14px;
+  }
+
+  .auth-form-panel {
+    min-height: auto;
+
+    padding: 40px 25px;
+  }
+
+  .auth-role-options {
+    flex-direction: column;
+  }
+}
+/* =========================================================
+   DIGITAL ASSET EXCHANGE
+   LOGIN & REGISTER DESIGN
+   ========================================================= */
+
+/* Main authentication page */
+
+.dae-auth-page {
+  min-height: calc(100vh - 70px);
+
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 45px 20px;
+
+  background:
+    radial-gradient(
+      circle at 5% 10%,
+      rgba(124, 92, 255, 0.18),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 95% 90%,
+      rgba(124, 92, 255, 0.16),
+      transparent 28%
+    ),
+    #f5f7fb;
+
+  box-sizing: border-box;
+}
+
+
+/* Main box */
+
+.dae-auth-wrapper {
+  width: 100%;
+
+  max-width: 1100px;
+
+  min-height: 680px;
+
+  display: flex;
+
+  overflow: hidden;
+
+  border-radius: 24px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 25px 70px rgba(24, 27, 65, 0.15);
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LEFT BRAND SIDE
+   ========================================================= */
+
+.dae-auth-brand {
+  width: 43%;
+
+  min-height: 680px;
+
+  display: flex;
+
+  align-items: center;
+
+  position: relative;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(117, 91, 255, 0.22),
+      transparent 25%
+    ),
+    linear-gradient(
+      145deg,
+      #171d3e 0%,
+      #202653 48%,
+      #342b80 100%
+    );
+
+  color: white;
+
+  box-sizing: border-box;
+}
+
+
+/* Decorative circle */
+
+.dae-auth-brand::before {
+  content: "";
+
+  position: absolute;
+
+  width: 260px;
+
+  height: 260px;
+
+  border-radius: 50%;
+
+  background: rgba(122, 99, 255, 0.12);
+
+  top: -100px;
+
+  left: -100px;
+}
+
+
+/* Second decorative circle */
+
+.dae-auth-brand::after {
+  content: "";
+
+  position: absolute;
+
+  width: 220px;
+
+  height: 220px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(255, 255, 255, 0.05);
+
+  right: -100px;
+
+  bottom: -90px;
+}
+
+
+/* Brand content */
+
+.dae-brand-content {
+  width: 100%;
+
+  padding: 55px;
+
+  position: relative;
+
+  z-index: 2;
+
+  box-sizing: border-box;
+}
+
+
+/* Brand icon */
+
+.dae-brand-icon {
+  width: 58px;
+
+  height: 58px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 15px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6655ed,
+      #8445ee
+    );
+
+  box-shadow:
+    0 12px 30px rgba(98, 76, 235, 0.35);
+
+  margin-bottom: 30px;
+
+  font-size: 28px;
+}
+
+
+/* Brand heading */
+
+.dae-brand-content h1 {
+  margin: 0;
+
+  font-size: 42px;
+
+  line-height: 1.05;
+
+  font-weight: 800;
+
+  letter-spacing: -1.5px;
+
+  color: white;
+}
+
+
+.dae-brand-content h1 span {
+  color: #9ca7ff;
+}
+
+
+/* Tagline */
+
+.dae-brand-tagline {
+  margin-top: 22px;
+
+  margin-bottom: 45px;
+
+  font-size: 16px;
+
+  line-height: 1.7;
+
+  color: rgba(255, 255, 255, 0.78);
+}
+
+
+/* Features */
+
+.dae-brand-feature {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  margin-bottom: 22px;
+}
+
+
+.dae-feature-icon {
+  width: 42px;
+
+  height: 42px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background: rgba(255, 255, 255, 0.10);
+
+  color: #a99bff;
+
+  font-size: 19px;
+}
+
+
+.dae-brand-feature strong {
+  display: block;
+
+  font-size: 14px;
+
+  margin-bottom: 3px;
+
+  color: white;
+}
+
+
+.dae-brand-feature small {
+  display: block;
+
+  font-size: 11px;
+
+  color: rgba(255, 255, 255, 0.55);
+}
+
+
+/* =========================================================
+   RIGHT FORM SIDE
+   ========================================================= */
+
+.dae-auth-form-section {
+  width: 57%;
+
+  background: white;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  padding: 45px;
+}
+
+
+.dae-auth-form-container {
+  width: 100%;
+
+  max-width: 520px;
+
+  margin: 0 auto;
+}
+
+
+/* Top icon */
+
+.dae-login-icon {
+  width: 50px;
+
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin: 0 auto 15px;
+
+  border-radius: 14px;
+
+  background: #f0efff;
+
+  color: #5145df;
+
+  font-size: 25px;
+}
+
+
+/* Heading */
+
+.dae-auth-form-container h2 {
+  text-align: center;
+
+  margin: 0;
+
+  color: #111827;
+
+  font-size: 30px;
+
+  font-weight: 800;
+}
+
+
+.dae-auth-subtitle {
+  text-align: center;
+
+  margin-top: 7px;
+
+  margin-bottom: 28px;
+
+  color: #7b8494;
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   ROLE SELECTION
+   ========================================================= */
+
+.dae-role-label {
+  font-size: 13px;
+
+  font-weight: 700;
+
+  color: #252b36;
+
+  margin-bottom: 9px;
+}
+
+
+.dae-role-selection {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+
+  margin-bottom: 22px;
+}
+
+
+.dae-role-card {
+  border: 1px solid #dfe2ea;
+
+  background: white;
+
+  border-radius: 12px;
+
+  min-height: 70px;
+
+  padding: 12px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  cursor: pointer;
+
+  text-align: left;
+
+  transition: all 0.2s ease;
+
+  font-family: inherit;
+}
+
+
+.dae-role-card:hover {
+  border-color: #7565ee;
+
+  background: #faf9ff;
+}
+
+
+.dae-role-card.active {
+  border: 2px solid #6557ed;
+
+  background: #f3f1ff;
+
+  box-shadow:
+    0 5px 18px rgba(101, 87, 237, 0.12);
+}
+
+
+.dae-role-icon {
+  width: 38px;
+
+  height: 38px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background: #f1f3f8;
+
+  color: #6b61dc;
+
+  font-size: 17px;
+}
+
+
+.dae-role-card.active .dae-role-icon {
+  background: #ffffff;
+
+  color: #5947e5;
+}
+
+
+.dae-role-text strong {
+  display: block;
+
+  color: #252a35;
+
+  font-size: 13px;
+
+  margin-bottom: 3px;
+}
+
+
+.dae-role-text span {
+  display: block;
+
+  color: #8a92a2;
+
+  font-size: 10px;
+}
+
+
+/* =========================================================
+   ERROR / SUCCESS
+   ========================================================= */
+
+.dae-auth-error {
+  padding: 11px 13px;
+
+  margin-bottom: 18px;
+
+  border-radius: 9px;
+
+  background: #fff1f1;
+
+  border: 1px solid #ffd2d2;
+
+  color: #b42318;
+
+  font-size: 12px;
+}
+
+
+.dae-auth-success {
+  padding: 11px 13px;
+
+  margin-bottom: 18px;
+
+  border-radius: 9px;
+
+  background: #ecfdf3;
+
+  border: 1px solid #b7ebc9;
+
+  color: #087443;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.dae-form-group {
+  margin-bottom: 18px;
+}
+
+
+.dae-form-group label {
+  display: block;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  color: #252b36;
+
+  margin-bottom: 7px;
+}
+
+
+.dae-input-wrapper {
+  width: 100%;
+
+  height: 47px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 0 13px;
+
+  border: 1px solid #dce0e8;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  box-sizing: border-box;
+
+  transition: all 0.2s ease;
+}
+
+
+.dae-input-wrapper:focus-within {
+  border-color: #6557ed;
+
+  box-shadow:
+    0 0 0 3px rgba(101, 87, 237, 0.10);
+}
+
+
+.dae-input-wrapper > i {
+  color: #a4aec0;
+
+  font-size: 16px;
+}
+
+
+.dae-input-wrapper input {
+  flex: 1;
+
+  width: 100%;
+
+  min-width: 0;
+
+  height: 100%;
+
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+
+  color: #252a35;
+
+  font-size: 13px;
+
+  font-family: inherit;
+}
+
+
+.dae-input-wrapper input::placeholder {
+  color: #aab2c0;
+}
+
+
+/* Password button */
+
+.dae-password-button {
+  border: none;
+
+  background: transparent;
+
+  color: #8b96a8;
+
+  cursor: pointer;
+
+  padding: 4px;
+
+  font-size: 15px;
+}
+
+
+/* Forgot password */
+
+.dae-forgot {
+  text-align: right;
+
+  margin-top: -5px;
+
+  margin-bottom: 18px;
+}
+
+
+.dae-forgot a {
+  color: #5749dc;
+
+  text-decoration: none;
+
+  font-size: 11px;
+
+  font-weight: 700;
+}
+
+
+.dae-forgot a:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   LOGIN BUTTON
+   ========================================================= */
+
+.dae-login-button {
+  width: 100%;
+
+  height: 48px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #5743e5,
+      #8138e8
+    );
+
+  color: white;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  box-shadow:
+    0 10px 22px rgba(101, 69, 229, 0.25);
+
+  transition: all 0.2s ease;
+}
+
+
+.dae-login-button:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 13px 28px rgba(101, 69, 229, 0.32);
+}
+
+
+.dae-login-button:active {
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   DIVIDER
+   ========================================================= */
+
+.dae-divider {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin: 23px 0 18px;
+
+  color: #a1a8b5;
+
+  font-size: 10px;
+}
+
+
+.dae-divider::before,
+.dae-divider::after {
+  content: "";
+
+  height: 1px;
+
+  background: #e5e7eb;
+
+  flex: 1;
+}
+
+
+/* Register text */
+
+.dae-register-text {
+  text-align: center;
+
+  color: #7d8491;
+
+  font-size: 12px;
+}
+
+
+.dae-register-text a {
+  color: #5144d9;
+
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+
+.dae-register-text a:hover {
+  text-decoration: underline;
+}
+
+
+/* Security */
+
+.dae-security-note {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  margin-top: 22px;
+
+  padding: 11px 12px;
+
+  border-radius: 8px;
+
+  background: #f8f9fb;
+
+  color: #7f8998;
+
+  font-size: 9px;
+}
+
+
+.dae-security-note i {
+  color: #25a56a;
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .dae-auth-wrapper {
+    max-width: 700px;
+  }
+
+  .dae-auth-brand {
+    width: 38%;
+  }
+
+  .dae-auth-form-section {
+    width: 62%;
+
+    padding: 30px;
+  }
+
+  .dae-brand-content {
+    padding: 35px;
+  }
+
+  .dae-brand-content h1 {
+    font-size: 31px;
+  }
+
+  .dae-brand-tagline {
+    font-size: 13px;
+  }
+
+}
+
+
+@media (max-width: 700px) {
+
+  .dae-auth-page {
+    padding: 20px 12px;
+
+    min-height: 100vh;
+  }
+
+  .dae-auth-wrapper {
+    display: block;
+
+    min-height: auto;
+
+    max-width: 500px;
+
+    border-radius: 18px;
+  }
+
+  .dae-auth-brand {
+    width: 100%;
+
+    min-height: 310px;
+
+    display: flex;
+
+    align-items: center;
+  }
+
+  .dae-brand-content {
+    padding: 35px;
+  }
+
+  .dae-brand-icon {
+    width: 48px;
+
+    height: 48px;
+
+    font-size: 21px;
+
+    margin-bottom: 20px;
+  }
+
+  .dae-brand-content h1 {
+    font-size: 30px;
+  }
+
+  .dae-brand-tagline {
+    margin-top: 12px;
+
+    margin-bottom: 25px;
+
+    font-size: 13px;
+  }
+
+  .dae-brand-feature {
+    margin-bottom: 12px;
+  }
+
+  .dae-feature-icon {
+    width: 35px;
+
+    height: 35px;
+
+    font-size: 15px;
+  }
+
+  .dae-brand-feature strong {
+    font-size: 12px;
+  }
+
+  .dae-brand-feature small {
+    font-size: 9px;
+  }
+
+  .dae-auth-form-section {
+    width: 100%;
+
+    padding: 35px 25px;
+  }
+
+}
+
+
+@media (max-width: 450px) {
+
+  .dae-role-selection {
+    grid-template-columns: 1fr;
+  }
+
+  .dae-auth-form-section {
+    padding: 30px 18px;
+  }
+
+  .dae-brand-content {
+    padding: 30px 25px;
+  }
+
+}
