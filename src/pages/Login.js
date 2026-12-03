@@ -12,9 +12,12 @@ function Login() {
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
 
+<<<<<<< HEAD
   const isStrongPassword = (value) =>
     /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9])\S{8,}$/.test(value);
 
+=======
+>>>>>>> 6907e8ae1754f2d54037263948e5e1a94eb0106f
   const openDeliveryPortal = () => {
     setDeliveryMode(true);
     setRole("delivery");
@@ -72,6 +75,7 @@ function Login() {
     e.preventDefault();
     setError("");
 
+<<<<<<< HEAD
     if (!isStrongPassword(password)) {
       setError(
         "Password must be at least 8 characters and include uppercase, lowercase, number and special character (no spaces)."
@@ -79,6 +83,8 @@ function Login() {
       return;
     }
 
+=======
+>>>>>>> 6907e8ae1754f2d54037263948e5e1a94eb0106f
     let users = [];
 
     try {
@@ -535,9 +541,12 @@ function Login() {
                     ></i>
                   </button>
                 </div>
+<<<<<<< HEAD
                 <small style={{ display: "block", marginTop: "8px", color: "#6c757d" }}>
                   Use 8+ characters including uppercase, lowercase, number and special character.
                 </small>
+=======
+>>>>>>> 6907e8ae1754f2d54037263948e5e1a94eb0106f
               </div>
 
               <div className="dae-forgot">

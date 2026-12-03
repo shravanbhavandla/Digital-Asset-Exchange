@@ -204,6 +204,12 @@ const addMonths = (date, months) => {
 const getProductName = (product) =>
   product?.name || product?.title || product?.productName || "Unnamed Product";
 
+<<<<<<< HEAD
+=======
+const getProductVendorEmail = (product) =>
+  product?.sellerEmail || product?.vendorEmail || "";
+
+>>>>>>> 6907e8ae1754f2d54037263948e5e1a94eb0106f
 const getProductImage = (product) =>
   product?.image ||
   (Array.isArray(product?.images) ? product.images[0] : "") ||
@@ -615,6 +621,15 @@ function AdminDashboard() {
     window.dispatchEvent(new Event("digitalAssetExchangeUsersUpdated"));
   };
 
+<<<<<<< HEAD
+=======
+  const saveOrders = (updatedOrders) => {
+    setOrders(updatedOrders);
+    localStorage.setItem(ORDERS_KEY, JSON.stringify(updatedOrders));
+    window.dispatchEvent(new Event("digitalAssetExchangeOrderUpdated"));
+  };
+
+>>>>>>> 6907e8ae1754f2d54037263948e5e1a94eb0106f
   const saveProducts = (updatedProducts) => {
     setProducts(updatedProducts);
     localStorage.setItem(PRODUCTS_KEY, JSON.stringify(updatedProducts));

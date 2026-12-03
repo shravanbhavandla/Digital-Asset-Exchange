@@ -199,12 +199,15 @@ function Register() {
     }
   };
 
+<<<<<<< HEAD
   const isStrongPassword = (password) =>
     /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9])\S{8,}$/.test(password);
 
   const passwordRulesMessage =
     "Password must be at least 8 characters and include uppercase, lowercase, number and special character (no spaces).";
 
+=======
+>>>>>>> 6907e8ae1754f2d54037263948e5e1a94eb0106f
   const validateSignature = () => {
     if (!hasSignature) {
       setError("Please draw your signature before registering.");
@@ -379,8 +382,13 @@ function Register() {
       return;
     }
 
+<<<<<<< HEAD
     if (!isStrongPassword(form.password)) {
       setError(passwordRulesMessage);
+=======
+    if (form.password.length < 6) {
+      setError("Password must contain at least 6 characters.");
+>>>>>>> 6907e8ae1754f2d54037263948e5e1a94eb0106f
       return;
     }
 
@@ -777,9 +785,12 @@ function Register() {
                   ></i>
                 </button>
               </div>
+<<<<<<< HEAD
               <small className="text-muted d-block mt-2">
                 Password must be 8+ characters with uppercase, lowercase, number and special character. Spaces are not allowed.
               </small>
+=======
+>>>>>>> 6907e8ae1754f2d54037263948e5e1a94eb0106f
             </div>
 
             <div className="mb-3">
