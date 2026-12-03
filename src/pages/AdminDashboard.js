@@ -19,6 +19,9 @@ const safeArray = (key) => {
 
 const normalize = (value) => String(value || "").trim().toLowerCase();
 
+
+
+
 const getOrderItems = (order) => {
   const items = order?.items || order?.products || [];
   return Array.isArray(items) ? items : [];
